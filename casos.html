@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casos de Estudio - Portal de IA</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Portal Ético de Uso de IA</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="consejos.html">Consejos Éticos</a></li>
+                <li><a href="casos.html">Casos de Estudio</a></li>
+                <li><a href="reflexiones.html">Reflexiones</a></li>
+                <li><a href="recursos.html">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Casos de Estudio: ¿Uso Ético o No Ético?</h2>
+            <p>Explora estas situaciones para entender la diferencia entre un uso ético y no ético de la IA.</p>
+            <div class="caso-estudio" onclick="mostrarModal('caso1')">
+                <h3>Caso 1: El Resumen de la Tarea</h3>
+                <p>Un estudiante usa una IA para resumir un artículo de 20 páginas para su tarea. El estudiante lee el resumen, lo reescribe con sus propias palabras y cita la fuente original.</p>
+            </div>
+            <div class="caso-estudio" onclick="mostrarModal('caso2')">
+                <h3>Caso 2: El Ensayo Completo</h3>
+                <p>Una estudiante le pide a una IA que escriba un ensayo completo sobre un tema y lo entrega como si fuera su propio trabajo, sin realizar ninguna edición.</p>
+            </div>
+            <div class="caso-estudio" onclick="mostrarModal('caso2')">
+                <h3>Caso 3: Trampa con IA examen final</h3>
+                <p>Alumna copia codigo de IA para poder hacer la base de datos pero es pillada ya que el profe pudo reconocer el codigo</p>
+            </div>
+            </section>
+    </main>
+    <footer>
+        <p>© 2025 Portal Ético de Uso de IA</p>
+        <p>benjam.martinezo@duocuc.cl</p>
+    </footer>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="cerrarModal()">&times;</span>
+            <h4 id="modal-titulo"></h4>
+            <p id="modal-descripcion"></p>
+        </div>
+    </div>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
